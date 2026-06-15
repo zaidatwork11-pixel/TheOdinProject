@@ -1,0 +1,19 @@
+.odd {
+    background-color: pink;
+    font-family: verdana, "DejaVu Sans", sans-serif;
+}
+
+#size {
+    font-size: 24px;
+}
+
+#two {
+    font-size: 36px;
+    color: blue;
+}
+
+#four {
+    font-weight: bold;
+    font-size: 24px;
+    background-color: lightgreen
+}
